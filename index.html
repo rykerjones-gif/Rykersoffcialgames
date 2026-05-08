@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryker's Style Unblocked Portal</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #121212; color: white; text-align: center; margin: 0; }
+        .nav { background: #1f1f1f; padding: 15px; display: flex; justify-content: center; gap: 10px; border-bottom: 2px solid #333; }
+        button { background: #3498db; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px; font-weight: bold; transition: 0.3s; }
+        button:hover { background: #2980b9; transform: scale(1.05); }
+        .container { margin-top: 20px; width: 100%; height: 80vh; }
+        iframe { width: 90%; height: 100%; border: 4px solid #333; border-radius: 10px; background: #000; }
+        .game-info { margin-top: 10px; font-size: 14px; color: #888; }
+    </style>
+</head>
+<body>
+
+    <div class="nav">
+        <button onclick="loadGame('slope')">Slope</button>
+        <button onclick="loadGame('drivemad')">Drive Mad</button>
+        <button onclick="loadGame('snake')">Snake (Classic)</button>
+    </div>
+
+    <div class="container" id="gameWindow">
+        <h2 style="margin-top: 100px;">Select a game to start playing!</h2>
+    </div>
+
+    <div class="game-info">
+        Note: Slope and Drive Mad require an internet connection to load from the source.
+    </div>
+
+    <script>
+        function loadGame(game) {
+            const window = document.getElementById('gameWindow');
+            if (game === 'slope') {
+                window.innerHTML = `<iframe src="https://sz-games.github.io/Slope.html" frameborder="0" scrolling="no" allowfullscreen></iframe>`;
+            } else if (game === 'drivemad') {
+                window.innerHTML = `<iframe src="https://ubg77.github.io/game131022/drive-mad/" frameborder="0" scrolling="no" allowfullscreen></iframe>`;
+            } else if (game === 'snake') {
+                // You can paste the Snake game logic here or link to another internal file
+                window.innerHTML = `<h2 style="color:#2ecc71">Classic Snake</h2><p>Snake is better run as a standalone file for speed.</p>`;
+            }
+        }
+    </script>
+</body>
+</html>
